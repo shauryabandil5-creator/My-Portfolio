@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shaurya Bandil | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b1120;
+    color: #f1f5f9;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #111a2e;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+section {
+    padding: 90px 10%;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #60a5fa;
+}
+
+.hero p {
+    color: #94a3b8;
+    margin: 20px 0;
+    max-width: 600px;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #60a5fa;
+    transform: translateY(-3px);
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #60a5fa;
+}
+
+.card {
+    background: #111a2e;
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid #24334d;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #60a5fa;
+}
+
+.card p {
+    color: #94a3b8;
+    margin-top: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.skills span {
+    display: inline-block;
+    background: #1e293b;
+    border: 1px solid #334155;
+    color: #93c5fd;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin: 7px;
+}
+
+.contact a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111a2e;
+    color: #94a3b8;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SB.</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <p>HELLO, I'M</p>
+        <h1>Shaurya <span>Bandil</span></h1>
+        <h2>IoT Student | Tech Enthusiast</h2>
+        <p>
+            Exploring technology, building innovative projects,
+            and developing skills to create meaningful digital experiences.
+        </p>
+        <a href="#projects" class="btn">Explore My Work →</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+        <p>
+            I'm Shaurya Bandil, a second-year B.Tech student
+            specializing in Internet of Things (IoT) at MITS Gwalior.
+            I am passionate about technology, software development,
+            and exploring innovative ideas.
+        </p>
+        <p>
+            I enjoy learning new technologies, experimenting with
+            projects, and continuously improving my technical skills.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="card">
+        <h3>Bachelor of Technology (B.Tech)</h3>
+        <p>Madhav Institute of Technology & Science (MITS), Gwalior</p>
+        <p>Branch: Internet of Things (IoT)</p>
+        <p>Academic Year: 2nd Year</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills">
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>Technology Exploration</span>
+        <span>Problem Solving</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>AI Website</h3>
+            <p>
+                An AI-focused website project exploring
+                artificial intelligence and modern web technologies.
+            </p>
+            <p><strong>Category:</strong> Web Development / AI</p>
+        </div>
+    </div>
+</section>
+
+<section id="achievements">
+    <h2 class="section-title">Achievements</h2>
+    <div class="card">
+        <p>More achievements and certifications coming soon!</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Let's Connect</h2>
+    <div class="card">
+        <p>Interested in collaborating or discussing technology?</p>
+        <p>Email: <a href="mailto:shauryabandil5@gmail.com">
+            shauryabandil5@gmail.com</a></p>
+        <a class="btn" href="mailto:shauryabandil5@gmail.com">
+            Contact Me
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Shaurya Bandil. All Rights Reserved.</p>
+    <p>Designed with passion for technology.</p>
+</footer>
+
+</body>
+</html>
